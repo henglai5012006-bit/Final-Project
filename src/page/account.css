@@ -1,0 +1,541 @@
+.account-page {
+  min-height: 100vh;
+  background: #141414;
+  color: white;
+  padding: 40px 20px;
+}
+
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.account-back-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  background: transparent;
+  border: none;
+
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  margin-bottom: 30px;
+}
+
+.account-back-btn:hover {
+  color: #e50914;
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.account-container {
+  width: 100%;
+  max-width: 800px;
+
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.account-title {
+  font-size: 36px;
+
+  margin: 0;
+
+  font-weight: 700;
+}
+
+
+.account-subtitle {
+  color: #999;
+
+  margin-top: 8px;
+
+  margin-bottom: 30px;
+}
+
+
+/* =========================================
+   PROFILE SECTION
+========================================= */
+
+.account-profile-section {
+  display: flex;
+
+  align-items: center;
+
+  gap: 25px;
+
+  background: #1f1f1f;
+
+  padding: 30px;
+
+  border-radius: 10px;
+
+  margin-bottom: 25px;
+}
+
+
+/* =========================================
+   PROFILE IMAGE
+========================================= */
+
+.account-image-wrapper {
+  position: relative;
+
+  width: 120px;
+  height: 120px;
+
+  flex-shrink: 0;
+}
+
+
+.account-profile-image,
+.account-default-avatar {
+  width: 120px;
+  height: 120px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+}
+
+
+.account-default-avatar {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: #333;
+
+  color: #aaa;
+}
+
+
+/* =========================================
+   CAMERA BUTTON
+========================================= */
+
+.account-camera-btn {
+  position: absolute;
+
+  right: 0;
+  bottom: 0;
+
+  width: 38px;
+  height: 38px;
+
+  border-radius: 50%;
+
+  background: #e50914;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  cursor: pointer;
+
+  border: 3px solid #1f1f1f;
+
+  transition: 0.2s;
+}
+
+
+.account-camera-btn:hover {
+  background: #f40612;
+
+  transform: scale(1.08);
+}
+
+
+/* =========================================
+   IMAGE INFO
+========================================= */
+
+.account-image-info h3 {
+  margin: 0 0 8px;
+
+  font-size: 20px;
+}
+
+
+.account-image-info p {
+  margin: 0;
+
+  color: #999;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+
+.account-image-info span {
+  display: block;
+
+  color: #e50914;
+
+  margin-top: 8px;
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   INFORMATION
+========================================= */
+
+.account-information {
+  background: #1f1f1f;
+
+  border-radius: 10px;
+
+  padding: 30px;
+
+  margin-bottom: 25px;
+}
+
+
+.account-information h2 {
+  margin: 0 0 25px;
+
+  font-size: 22px;
+}
+
+
+/* =========================================
+   FIELD
+========================================= */
+
+.account-field {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 20px 0;
+
+  border-bottom: 1px solid #333;
+}
+
+
+.account-field:last-child {
+  border-bottom: none;
+}
+
+
+/* =========================================
+   LABEL
+========================================= */
+
+.field-label {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  color: #aaa;
+
+  min-width: 150px;
+}
+
+
+/* =========================================
+   VALUE
+========================================= */
+
+.account-value-area {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-end;
+
+  gap: 15px;
+}
+
+
+.account-value-area strong {
+  color: white;
+
+  text-align: right;
+}
+
+
+/* =========================================
+   EDIT BUTTON
+========================================= */
+
+.account-edit-btn {
+  background: #333;
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 16px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+
+
+.account-edit-btn:hover {
+  background: #444;
+}
+
+
+/* =========================================
+   EDIT NAME
+========================================= */
+
+.edit-name-area {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: flex-end;
+
+  gap: 12px;
+}
+
+
+.account-name-input {
+  width: 300px;
+
+  box-sizing: border-box;
+
+  padding: 12px 15px;
+
+  background: #333;
+
+  color: white;
+
+  border: 1px solid #555;
+
+  border-radius: 5px;
+
+  outline: none;
+
+  font-size: 16px;
+}
+
+
+.account-name-input:focus {
+  border-color: #e50914;
+}
+
+
+/* =========================================
+   EDIT BUTTONS
+========================================= */
+
+.account-edit-buttons {
+  display: flex;
+
+  gap: 8px;
+}
+
+
+.account-save-btn,
+.account-cancel-btn {
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  border: none;
+
+  padding: 9px 15px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+}
+
+
+.account-save-btn {
+  background: #e50914;
+
+  color: white;
+}
+
+
+.account-save-btn:hover {
+  background: #f40612;
+}
+
+
+.account-save-btn:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+.account-cancel-btn {
+  background: #333;
+
+  color: white;
+}
+
+
+.account-cancel-btn:hover {
+  background: #444;
+}
+
+
+/* =========================================
+   READ ONLY
+========================================= */
+
+.read-only {
+  font-size: 12px;
+
+  color: #777;
+
+  background: #292929;
+
+  padding: 5px 8px;
+
+  border-radius: 4px;
+}
+
+
+/* =========================================
+   NOTICE
+========================================= */
+
+.account-notice {
+  background: #1f1f1f;
+
+  padding: 20px 25px;
+
+  border-radius: 10px;
+
+  color: #aaa;
+}
+
+
+.account-notice strong {
+  color: white;
+
+  display: block;
+
+  margin-bottom: 8px;
+}
+
+
+.account-notice p {
+  margin: 0;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   LOADING
+========================================= */
+
+.account-loading {
+  min-height: 80vh;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .account-page {
+    padding: 25px 15px;
+  }
+
+
+  .account-title {
+    font-size: 30px;
+  }
+
+
+  .account-profile-section {
+    flex-direction: column;
+
+    text-align: center;
+
+    padding: 25px 15px;
+  }
+
+
+  .account-field {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+
+  .field-label {
+    min-width: auto;
+  }
+
+
+  .account-value-area {
+    width: 100%;
+
+    justify-content: space-between;
+  }
+
+
+  .account-value-area strong {
+    text-align: left;
+  }
+
+
+  .edit-name-area {
+    width: 100%;
+
+    align-items: stretch;
+  }
+
+
+  .account-name-input {
+    width: 100%;
+  }
+
+
+  .account-edit-buttons {
+    justify-content: flex-start;
+  }
+
+}
